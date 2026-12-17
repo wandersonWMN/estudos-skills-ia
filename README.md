@@ -18,6 +18,12 @@ Skills são pastas com um arquivo SKILL.md que ensinam uma IA de programação, 
 ## Vídeo com IA
 - HyperFrames (HeyGen) — https://github.com/heygen-com/hyperframes — editor de vídeo com IA gratuito e de código aberto (Apache 2.0): você pede o vídeo em texto, pelo Claude Code, pelo aplicativo gratuito Studio ou pelo terminal, e ele gera/edita o MP4. Tem plano gratuito no Studio; recursos avançados são pagos. Instalação das skills: npx skills add heygen-com/hyperframes.
 
+## Novidades salvas em 17/12/2026
+
+- Superpowers — https://github.com/obra/superpowers — metodologia gratuita e de código aberto (MIT) de skills para agentes de IA, em alta no GitHub Trending de hoje: antes de construir, a IA pergunta o objetivo, monta o plano, testa e revisa. Útil para estudar como organizar projetos com IA em etapas, sem sair executando. Só salvar para estudar por enquanto, sem instalar.
+
+- Gemini Skills (Google) — https://github.com/google-gemini/gemini-skills — coleção oficial do Google, gratuita e de código aberto (Apache 2.0), de skills para a API do Gemini: texto, imagem, vídeo, áudio e busca em documentos. Complementa as skills da Anthropic e da Microsoft já salvas aqui. Atenção: usar a API do Gemini pode ter limites e custo, então por enquanto é só para estudar, sem instalar e sem cadastrar cartão.
+
 ## Segurança antes de instalar
 - Instale só de repositórios oficiais ou bem conhecidos e leia o SKILL.md antes de ativar.
 - Nunca cole senhas, chaves ou dados internos da empresa em skill de terceiros.
