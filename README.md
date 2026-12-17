@@ -39,3 +39,23 @@ Skills são pastas com um arquivo SKILL.md que ensinam uma IA de programação, 
 
 ## Anotações
 Espaço para registrar aprendizados.
+
+## Equipe de skills no Claude — versão corrigida (17/12/2026)
+
+A lista de 42 itens do post tinha vários links errados ou inventados. Abaixo só ficaram os itens conferidos, com o link certo:
+
+
+- [Superpowers](https://github.com/obra/superpowers) — metodologia de skills para planejar, construir e revisar com IA (o post citava um repositório errado).
+- [Skills oficiais da Anthropic](https://github.com/anthropics/skills) — coleção oficial, onde ficam Skill Creator, Frontend Design e Canvas Design.
+
+- [Context7](https://github.com/upstash/context7) — documentação atualizada de bibliotecas para a IA consultar.
+- [Playwright](https://github.com/microsoft/playwright) — testar e automatizar páginas no navegador.
+
+- [Claude-Mem](https://github.com/thedotmack/claude-mem) — memória para o Claude lembrar do contexto entre sessões (o post citava o dono errado).
+- [Excalidraw](https://github.com/excalidraw/excalidraw) — desenhar diagramas e esquemas simples.
+
+- [n8n](https://github.com/n8n-io/n8n) — automatizar tarefas ligando aplicativos.
+- [Claude Code](https://github.com/anthropics/claude-code) — agente de programação da Anthropic no terminal.
+
+Não instale nada por enquanto: esta lista é só para estudo e referência.
+
