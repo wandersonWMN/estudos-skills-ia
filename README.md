@@ -24,6 +24,10 @@ Skills são pastas com um arquivo SKILL.md que ensinam uma IA de programação, 
 
 - Gemini Skills (Google) — https://github.com/google-gemini/gemini-skills — coleção oficial do Google, gratuita e de código aberto (Apache 2.0), de skills para a API do Gemini: texto, imagem, vídeo, áudio e busca em documentos. Complementa as skills da Anthropic e da Microsoft já salvas aqui. Atenção: usar a API do Gemini pode ter limites e custo, então por enquanto é só para estudar, sem instalar e sem cadastrar cartão.
 
+## Novidades salvas em 18/12/2026
+
+- OpenAI Plugins (oficial) — https://github.com/openai/plugins — coleção oficial da OpenAI, em 1º lugar no GitHub Trending de hoje, com exemplos de plugins para o Codex: cada plugin junta skills, comandos e conexões com ferramentas (ex.: Notion para planejamento e reuniões, Google Slides, Remotion para vídeo). Útil para comparar como Anthropic, Microsoft, Google e agora a OpenAI organizam skills/plugins, antes de criar as suas. Atenção: o repositório não tem uma licença única — a licença é de cada plugin (muitos MIT, alguns proprietários ou sem licença declarada), então é só para estudar a estrutura, sem copiar nem instalar por enquanto; usar o Codex pode exigir conta/plano.
+
 ## Segurança antes de instalar
 - Instale só de repositórios oficiais ou bem conhecidos e leia o SKILL.md antes de ativar.
 - Nunca cole senhas, chaves ou dados internos da empresa em skill de terceiros.
