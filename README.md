@@ -63,3 +63,14 @@ A lista de 42 itens do post tinha vários links errados ou inventados. Abaixo s�
 
 Não instale nada por enquanto: esta lista é só para estudo e referência.
 
+
+
+## Agentes estilo J.A.R.V.I.S. (Homem de Ferro) — salvos em 19/12/2026
+
+Três projetos gratuitos e de código aberto inspirados no J.A.R.V.I.S.:
+
+1. **JARVIS Mark LVII** — https://github.com/mohitraj8503/JARVIS-Mark-LVII — assistente de voz para Windows, Mac e Linux com tela holográfica 3D; responde por voz, controla o computador, funciona com Gemini, OpenAI ou modelo local pelo Ollama sem chave paga e tem instalador pronto. Licença CC BY-NC 4.0 (uso não comercial).
+2. **ZEHEN** — https://github.com/priyanshusta/ZEHEN — agente gratuito para Windows 10/11 que controla o PC por voz, enxerga a tela e trabalha nos aplicativos, sem chave de API; usa Claude/ChatGPT/Gemini já existentes ou roda offline. Licença AGPL-3.0.
+3. **aceFelix/jarvis** — https://github.com/aceFelix/jarvis — mordomo de IA que mora no computador: conversa, ouve, fala, opera arquivos, navegador, mouse e teclado e fica de prontidão. Licença Apache-2.0.
+
+**Avisos:** são projetos de comunidade, recentes e pequenos, e podem ter erros. Alguns pedem Python e outras ferramentas. Como controlam o computador, instalar só de fonte conferida e nunca no computador da empresa sem autorização. Para estudar em casa.
