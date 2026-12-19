@@ -74,3 +74,15 @@ Três projetos gratuitos e de código aberto inspirados no J.A.R.V.I.S.:
 3. **aceFelix/jarvis** — https://github.com/aceFelix/jarvis — mordomo de IA que mora no computador: conversa, ouve, fala, opera arquivos, navegador, mouse e teclado e fica de prontidão. Licença Apache-2.0.
 
 **Avisos:** são projetos de comunidade, recentes e pequenos, e podem ter erros. Alguns pedem Python e outras ferramentas. Como controlam o computador, instalar só de fonte conferida e nunca no computador da empresa sem autorização. Para estudar em casa.
+
+## Freefall — agente de voz que controla a tela (salvo em 19/12/2026)
+
+[Freefall](https://github.com/walidboulanouar/freefall) é uma alternativa gratuita e de código aberto (licença MIT) ao Skydive da OpenAI, que é pago e só para assinantes caros.
+
+Você segura uma tecla, fala o que quer, e ele olha a tela, clica, digita e rola por você, começando antes de você terminar de falar.
+
+Aceita Claude, ChatGPT, Gemini, OpenRouter ou modelo local pelo Ollama. O programa é gratuito, mas modelo de nuvem pode pedir chave de API com custo.
+
+Nasceu para Mac (macOS 14 ou mais novo), com versões de teste para Windows e Linux. O instalador não tem assinatura digital.
+
+**Avisos:** agente que controla a tela pode errar, então testar primeiro em tarefa sem risco. Conferir o que sai do computador para a nuvem. Nunca instalar no computador da empresa sem autorização.
