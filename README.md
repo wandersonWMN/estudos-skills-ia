@@ -86,3 +86,14 @@ Aceita Claude, ChatGPT, Gemini, OpenRouter ou modelo local pelo Ollama. O progra
 Nasceu para Mac (macOS 14 ou mais novo), com versões de teste para Windows e Linux. O instalador não tem assinatura digital.
 
 **Avisos:** agente que controla a tela pode errar, então testar primeiro em tarefa sem risco. Conferir o que sai do computador para a nuvem. Nunca instalar no computador da empresa sem autorização.
+
+
+## OpenJarvis — o Jarvis de Stanford (salvo em 20/12/2026)
+
+[OpenJarvis](https://github.com/open-jarvis/OpenJarvis) é um assistente pessoal gratuito e de código aberto (licença Apache-2.0), desenvolvido em laboratórios de IA de Stanford, que roda no próprio computador com modelo local pelo Ollama, sem assinatura.
+
+Tem um agente de resumo da manhã que lê e-mails, agenda e tarefas e fala os mais importantes em voz alta, além de agentes de pesquisa e de código.
+
+**Instalação:** tem instalador para Windows e aplicativo de desktop para baixar nas releases. O vídeo que indicou sugere colar o link no Claude Code e pedir para instalar, mas o Claude Code pede plano pago.
+
+**Avisos:** conectar Gmail e agenda dá acesso aos seus dados ao programa, então conferir as permissões; modelo local pede um computador razoável; nunca instalar no computador da empresa sem autorização.
