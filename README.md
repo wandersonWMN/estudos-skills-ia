@@ -97,3 +97,12 @@ Tem um agente de resumo da manhã que lê e-mails, agenda e tarefas e fala os ma
 **Instalação:** tem instalador para Windows e aplicativo de desktop para baixar nas releases. O vídeo que indicou sugere colar o link no Claude Code e pedir para instalar, mas o Claude Code pede plano pago.
 
 **Avisos:** conectar Gmail e agenda dá acesso aos seus dados ao programa, então conferir as permissões; modelo local pede um computador razoável; nunca instalar no computador da empresa sem autorização.
+
+## DeepSeek Harness — agente de código aberto (salvo em 21/12/2026)
+
+O DeepSeek Harness é o agente oficial da DeepSeek, gratuito e de código aberto (licença MIT), no estilo do Claude Code: ele trabalha numa pasta do computador, lê e edita arquivos, roda comandos e escreve código. Aceita os modelos do DeepSeek e de outros provedores, como Claude e GPT, e também modelo local pelo Ollama.
+
+Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando na API do DeepSeek, Claude ou GPT, paga por uso. Só fica totalmente grátis com modelo local pelo Ollama, que pesa no computador. Ainda é versão de prévia para desenvolvedor, muda bastante de uma versão para outra, e o próprio projeto avisa que é experimental e pode apagar arquivo ou vazar credencial se usado sem cuidado. Instalar pede Node.js e rodar comando no terminal. Nunca instalar no computador da empresa sem autorização. Nada foi instalado; salvo para estudar.
+
+- Projeto oficial: https://github.com/deepseek-ai/deepseek-harness
+- Para baixar o código: na página do projeto, botão verde Code e depois Download ZIP, extrair e ler o README antes de rodar qualquer coisa.
