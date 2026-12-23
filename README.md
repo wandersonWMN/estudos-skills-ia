@@ -106,3 +106,8 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 
 - Projeto oficial: https://github.com/deepseek-ai/deepseek-harness
 - Para baixar o código: na página do projeto, botão verde Code e depois Download ZIP, extrair e ler o README antes de rodar qualquer coisa.
+
+
+## Novidades salvas em 23/12/2026
+
+- UI UX Pro Max — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill — skill gratuita e de código aberto (MIT), em alta no GitHub Trending de hoje, que ensina o agente de programação (Claude Code, Codex, Cursor etc.) a caprichar na tela dos aplicativos: estilos de interface, cores, fontes, gráficos e regras de usabilidade para consultar antes de construir a tela. Útil quando você criar suas próprias ferramentas e telas com IA, para não ficarem com cara de improviso. Ressalvas: só estudar por enquanto, nada instalado; usar de verdade pede um agente de programação, que pode exigir conta/plano/chave com custo; existe uma versão Premium paga à parte (marca, logo e slides) — não assinar, a versão gratuita do GitHub já basta para estudar.
