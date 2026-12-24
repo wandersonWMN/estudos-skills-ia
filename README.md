@@ -111,3 +111,12 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 ## Novidades salvas em 23/12/2026
 
 - UI UX Pro Max — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill — skill gratuita e de código aberto (MIT), em alta no GitHub Trending de hoje, que ensina o agente de programação (Claude Code, Codex, Cursor etc.) a caprichar na tela dos aplicativos: estilos de interface, cores, fontes, gráficos e regras de usabilidade para consultar antes de construir a tela. Útil quando você criar suas próprias ferramentas e telas com IA, para não ficarem com cara de improviso. Ressalvas: só estudar por enquanto, nada instalado; usar de verdade pede um agente de programação, que pode exigir conta/plano/chave com custo; existe uma versão Premium paga à parte (marca, logo e slides) — não assinar, a versão gratuita do GitHub já basta para estudar.
+
+
+## Open Ultron — assistente de voz para Windows (salvo em 24/12/2026)
+
+- Projeto oficial: https://github.com/codeWithNitish01/OpenUltron
+- O que é: assistente gratuito e de código aberto, feito em cima do OpenJarvis (Stanford). No Windows 10/11, responde por voz ao chamar “Ultron”, abre programas e, no modo Pilot, pode olhar e controlar a tela com mouse e teclado.
+- Como funciona: a chave gratuita da NVIDIA pode ser o cérebro na nuvem, mas tem limite e as perguntas vão para o servidor da NVIDIA. Não deixar ler e-mail privado, documento da empresa ou senha. Modelo local pelo Ollama evita a nuvem, mas pesa no computador.
+- Instalação: não é um instalador simples. Pelo Claude Code pede plano pago do Claude; pelo caminho manual precisa instalar uv e Node.js e rodar comandos. Só estudar por enquanto, nada instalado.
+- Cuidado: como pode controlar a tela, testar só em casa, nunca no computador da empresa sem autorização, e começar sem conta de banco aberta. Para baixar o código: botão verde Code → Download ZIP → extrair e ler o README antes de executar qualquer coisa.
