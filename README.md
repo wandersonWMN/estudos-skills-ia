@@ -120,3 +120,12 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 - Como funciona: a chave gratuita da NVIDIA pode ser o cérebro na nuvem, mas tem limite e as perguntas vão para o servidor da NVIDIA. Não deixar ler e-mail privado, documento da empresa ou senha. Modelo local pelo Ollama evita a nuvem, mas pesa no computador.
 - Instalação: não é um instalador simples. Pelo Claude Code pede plano pago do Claude; pelo caminho manual precisa instalar uv e Node.js e rodar comandos. Só estudar por enquanto, nada instalado.
 - Cuidado: como pode controlar a tela, testar só em casa, nunca no computador da empresa sem autorização, e começar sem conta de banco aberta. Para baixar o código: botão verde Code → Download ZIP → extrair e ler o README antes de executar qualquer coisa.
+
+
+## Novidades salvas em 25/12/2026
+
+### Docling — transformar PDF e documentos em texto para IA
+- Projeto: https://github.com/docling-project/docling
+- O que é: ferramenta gratuita e de código aberto (licença MIT, projeto iniciado na IBM e hoje na LF AI & Data Foundation) que converte PDF, Word, PowerPoint, Excel, HTML e imagens em texto organizado (Markdown/JSON), mantendo tabelas, ordem de leitura e fórmulas.
+- Para que serve para você: transformar apostilas e PDFs de estudo em texto limpo para resumir, perguntar e organizar com IA — base prática para estudar com IA no dia a dia.
+- Cuidados: só estudar por enquanto, nada foi instalado. Usar de verdade pede Python 3.10+ e instalação no computador (pode pesar no notebook; testar com calma, de preferência fora do horário de estudo). Os modelos de IA que ele baixa têm licenças próprias, separadas da MIT do código. Nunca usar documento interno da empresa; testar só com material seu de estudo.
