@@ -129,3 +129,8 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 - O que é: ferramenta gratuita e de código aberto (licença MIT, projeto iniciado na IBM e hoje na LF AI & Data Foundation) que converte PDF, Word, PowerPoint, Excel, HTML e imagens em texto organizado (Markdown/JSON), mantendo tabelas, ordem de leitura e fórmulas.
 - Para que serve para você: transformar apostilas e PDFs de estudo em texto limpo para resumir, perguntar e organizar com IA — base prática para estudar com IA no dia a dia.
 - Cuidados: só estudar por enquanto, nada foi instalado. Usar de verdade pede Python 3.10+ e instalação no computador (pode pesar no notebook; testar com calma, de preferência fora do horário de estudo). Os modelos de IA que ele baixa têm licenças próprias, separadas da MIT do código. Nunca usar documento interno da empresa; testar só com material seu de estudo.
+
+
+## Novidades salvas em 26/12/2026
+
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — radar de notícias com IA, gratuito e de código aberto (licença MIT), em alta no GitHub Trending em 26/12/2026. Ele reúne itens de fontes como RSS, GitHub, Hacker News e Reddit, usa um modelo de IA para dar nota, tirar repetidos e montar um resumo diário do que importa. Para estudar: dá para adaptar a ideia para acompanhar novidades de IA, engenharia e qualidade sem ler tudo. Ressalvas: só estudar por enquanto, nada foi instalado; rodar pede Python 3.11.5+ e um modelo de IA (chave de API pode custar, ou modelo local pode pesar no notebook); as notas e resumos são opinião do modelo e podem errar, então confira a fonte antes de confiar.
