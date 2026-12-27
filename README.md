@@ -134,3 +134,12 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 ## Novidades salvas em 26/12/2026
 
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — radar de notícias com IA, gratuito e de código aberto (licença MIT), em alta no GitHub Trending em 26/12/2026. Ele reúne itens de fontes como RSS, GitHub, Hacker News e Reddit, usa um modelo de IA para dar nota, tirar repetidos e montar um resumo diário do que importa. Para estudar: dá para adaptar a ideia para acompanhar novidades de IA, engenharia e qualidade sem ler tudo. Ressalvas: só estudar por enquanto, nada foi instalado; rodar pede Python 3.11.5+ e um modelo de IA (chave de API pode custar, ou modelo local pode pesar no notebook); as notas e resumos são opinião do modelo e podem errar, então confira a fonte antes de confiar.
+
+
+## Novidades salvas em 27/12/2026
+
+### Colab MCP — agente de IA usando o Google Colab (googlecolab/colab-mcp)
+- Link: https://github.com/googlecolab/colab-mcp
+- O que é: servidor MCP oficial do Google Colab, gratuito e de código aberto (licença Apache-2.0). Ele liga um agente de IA rodando no seu computador a uma sessão do Google Colab aberta no navegador, para o agente criar e executar células de Python lá na nuvem.
+- Por que serve para você: o Colab roda o código nos computadores do Google, com GPU gratuita dentro dos limites do plano grátis. Isso ajuda a estudar Python e a treinar o YOLO (visão computacional para inspeção de qualidade) sem pesar no seu notebook.
+- Ressalvas: só estudar por enquanto, nada foi instalado. Para usar, pede um agente local compatível (por exemplo Gemini CLI, Claude Code ou Windsurf), Python/uv e conta Google; o agente pode exigir conta, plano ou chave com custo. O Colab gratuito tem limite de tempo e de GPU e a sessão pode cair. Nunca envie foto, documento ou dado interno da empresa para o Colab sem autorização.
