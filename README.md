@@ -143,3 +143,15 @@ Ressalvas: o programa é grátis, mas a IA que ele usa pode custar. Conectando n
 - O que é: servidor MCP oficial do Google Colab, gratuito e de código aberto (licença Apache-2.0). Ele liga um agente de IA rodando no seu computador a uma sessão do Google Colab aberta no navegador, para o agente criar e executar células de Python lá na nuvem.
 - Por que serve para você: o Colab roda o código nos computadores do Google, com GPU gratuita dentro dos limites do plano grátis. Isso ajuda a estudar Python e a treinar o YOLO (visão computacional para inspeção de qualidade) sem pesar no seu notebook.
 - Ressalvas: só estudar por enquanto, nada foi instalado. Para usar, pede um agente local compatível (por exemplo Gemini CLI, Claude Code ou Windsurf), Python/uv e conta Google; o agente pode exigir conta, plano ou chave com custo. O Colab gratuito tem limite de tempo e de GPU e a sessão pode cair. Nunca envie foto, documento ou dado interno da empresa para o Colab sem autorização.
+
+
+## ECC — equipe de agentes para o Claude Code (salvo em 30/12/2026)
+
+Projeto gratuito e de código aberto (licença MIT), com mais de 320 mil estrelas no GitHub. Em vez de um assistente sozinho, o Claude Code vira uma equipe: um agente planeja, outro programa, outro testa, outro revisa o código e outro cuida da segurança. São cerca de 72 agentes, 329 skills e 99 comandos.
+
+- Projeto oficial: https://github.com/affaan-m/ECC
+- O ECC é grátis, mas quem executa é o Claude Code, que pede plano pago da Anthropic. Sem ele, o ECC serve como biblioteca de arquivos de instrução para estudar.
+- Não instalar tudo de uma vez: o próprio projeto recomenda começar pelo perfil mínimo e escolher poucos agentes e skills.
+- Tudo em inglês e pensado para quem já programa. Para estudar como uma equipe de agentes se organiza.
+- Existe uma versão paga para empresas (ECC Pro), mas o repositório aberto continua grátis.
+- Para baixar o projeto oficial: abrir o link, clicar no botão verde Code → Download ZIP → extrair → abrir a pasta e ler o README.
