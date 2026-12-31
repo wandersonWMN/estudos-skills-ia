@@ -155,3 +155,15 @@ Projeto gratuito e de código aberto (licença MIT), com mais de 320 mil estrela
 - Tudo em inglês e pensado para quem já programa. Para estudar como uma equipe de agentes se organiza.
 - Existe uma versão paga para empresas (ECC Pro), mas o repositório aberto continua grátis.
 - Para baixar o projeto oficial: abrir o link, clicar no botão verde Code → Download ZIP → extrair → abrir a pasta e ler o README.
+
+
+## FreeLLMAPI — Claude Code com modelos gratuitos (salvo em 30/12/2026)
+
+- Projeto: https://github.com/tashfeenahmed/freellmapi (gratuito, código aberto, licença MIT)
+- O que faz: junta as cotas gratuitas de dezenas de provedores de IA (Gemini, DeepSeek, GLM, Kimi, Mistral e outros) num endereço só. Quando um modelo atinge o limite gratuito, ele troca automaticamente para o próximo.
+- Dá para apontar o Claude Code para ele e usar sem pagar o plano do Claude. Mas atenção: quem responde NÃO é o Claude, é o modelo gratuito da vez, com qualidade variável.
+- Os "bilhões de tokens grátis" dos vídeos são a soma das cotas de todos os provedores. Para aproveitar bem, precisa criar conta e chave gratuita em cada provedor.
+- Suas perguntas e seu código vão para o provedor da vez: nunca usar com dado ou código da empresa.
+- Tem catálogo opcional pago de US$ 19/ano; dá para ignorar.
+- O próprio projeto diz que é para experimento pessoal e estudo, não para trabalho sério.
+- Instalar só em casa, quando o notebook estiver leve, guiado passo a passo. Nada instalado ainda.
