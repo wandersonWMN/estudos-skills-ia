@@ -167,3 +167,12 @@ Projeto gratuito e de código aberto (licença MIT), com mais de 320 mil estrela
 - Tem catálogo opcional pago de US$ 19/ano; dá para ignorar.
 - O próprio projeto diz que é para experimento pessoal e estudo, não para trabalho sério.
 - Instalar só em casa, quando o notebook estiver leve, guiado passo a passo. Nada instalado ainda.
+
+
+## Novidades salvas em 31/12/2026
+
+### Orca — vários agentes de IA trabalhando lado a lado
+- Projeto: https://github.com/stablyai/orca
+- O que é: ambiente gratuito e de código aberto (licença MIT) para rodar vários agentes de programação com IA ao mesmo tempo, cada um na sua cópia separada do projeto (worktree do Git), sem um atrapalhar o outro. Funciona no computador e tem aplicativo companheiro para celular.
+- Para que serve no estudo: entender como organizar uma "equipe" de agentes de IA em tarefas paralelas, combinando com as skills e agentes já salvos neste repositório.
+- Ressalvas: só estudar por enquanto, nada instalado. O Orca é grátis, mas os agentes que ele comanda (como Claude Code ou Codex) podem exigir conta, plano ou chave com custo — rodar vários ao mesmo tempo multiplica o consumo. Pode pesar no notebook. Nunca usar com código, documento ou dado interno da empresa sem autorização.
