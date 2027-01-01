@@ -176,3 +176,11 @@ Projeto gratuito e de código aberto (licença MIT), com mais de 320 mil estrela
 - O que é: ambiente gratuito e de código aberto (licença MIT) para rodar vários agentes de programação com IA ao mesmo tempo, cada um na sua cópia separada do projeto (worktree do Git), sem um atrapalhar o outro. Funciona no computador e tem aplicativo companheiro para celular.
 - Para que serve no estudo: entender como organizar uma "equipe" de agentes de IA em tarefas paralelas, combinando com as skills e agentes já salvos neste repositório.
 - Ressalvas: só estudar por enquanto, nada instalado. O Orca é grátis, mas os agentes que ele comanda (como Claude Code ou Codex) podem exigir conta, plano ou chave com custo — rodar vários ao mesmo tempo multiplica o consumo. Pode pesar no notebook. Nunca usar com código, documento ou dado interno da empresa sem autorização.
+
+## Novidades salvas em 01/01/2027
+
+### Speech-to-Speech (Hugging Face) — agente de voz com IA rodando no próprio computador
+- Projeto: huggingface/speech-to-speech — https://github.com/huggingface/speech-to-speech
+- O que é: projeto gratuito e de código aberto (Apache-2.0) da Hugging Face para montar um assistente de voz completo com modelos abertos: ele percebe quando você fala, transcreve a fala, o modelo de linguagem responde e a voz sintetizada fala a resposta. No caminho padrão roda tudo no próprio computador, sem chave de API nem nuvem, e cada etapa pode ser trocada por outro modelo.
+- Por que é útil para você: é a base para entender e um dia montar um assistente de voz tipo Jarvis seu, sem depender de serviço pago, combinando com o Whisper e o VoxCPM já salvos.
+- Ressalvas: só estudar por enquanto, nada foi instalado. Pede Python e baixar modelos de IA, o que pode pesar e travar no seu notebook atual. Modelos opcionais têm licenças próprias — confira antes de usar. Clonagem de voz só com a própria voz ou com autorização, avisando que é voz de IA. Nunca use dado, documento ou código interno da empresa sem autorização.
